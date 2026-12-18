@@ -1,0 +1,1 @@
+const o=4,t=16,c=0,e=0,n=1,p=2,r=3,s=4,x=5,_=6,K=7,E=8;export{t as COARSE,x as K_BRIDGE,K as K_BUILDING,E as K_CLIFF,_ as K_FORD,p as K_FOREST,e as K_OPEN,n as K_ROAD,r as K_TOWN,s as K_WATER,o as NAV,c as WATER_LEVEL};

@@ -1,0 +1,726 @@
+{
+ "source": "C:\\Dev\\Prototypes\\incremental-rts\\assets\\audio",
+ "sfx": {
+  "rifle": {
+   "files": [
+    "sfx/rifle_01.ogg",
+    "sfx/rifle_05.ogg",
+    "sfx/rifle_10.ogg"
+   ],
+   "loop": false,
+   "from": [
+    "Best Of Sound FX 2025\\WeaponsSets\\01SingleShot .wav",
+    "Best Of Sound FX 2025\\WeaponsSets\\21Shot02 .wav",
+    "Best Of Sound FX 2025\\WeaponsSets\\33Shot .wav"
+   ]
+  },
+  "mg": {
+   "files": [
+    "sfx/mg_01.ogg",
+    "sfx/mg_05.ogg",
+    "sfx/mg_08.ogg"
+   ],
+   "loop": false,
+   "from": [
+    "Best Of Sound FX 2025\\WeaponsMachineGuns\\LightMachineGunFire01.wav",
+    "Best Of Sound FX 2025\\WeaponsMachineGuns\\LightMachineGunFire25.wav",
+    "Best Of Sound FX 2025\\WeaponsMachineGuns\\LightMachineGunFire80.wav"
+   ]
+  },
+  "hmg": {
+   "files": [
+    "sfx/hmg_01.ogg",
+    "sfx/hmg_06.ogg"
+   ],
+   "loop": false,
+   "from": [
+    "Best Of Sound FX 2025\\WeaponsMachineGuns\\HeavyMachineGunFire01.wav",
+    "Best Of Sound FX 2025\\WeaponsMachineGuns\\HeavyMachineGunFire64.wav"
+   ]
+  },
+  "autocannon": {
+   "files": [
+    "sfx/autocannon_01.ogg",
+    "sfx/autocannon_06.ogg"
+   ],
+   "loop": false,
+   "from": [
+    "Best Of Sound FX 2025\\WeaponsCannons\\Autocannon01-01.wav",
+    "Best Of Sound FX 2025\\WeaponsCannons\\Autocannon10.wav"
+   ]
+  },
+  "flak": {
+   "files": [
+    "sfx/flak_01.ogg",
+    "sfx/flak_04.ogg"
+   ],
+   "loop": false,
+   "from": [
+    "Best Of Sound FX 2025\\WeaponsCannons\\FastFire01.wav",
+    "Best Of Sound FX 2025\\WeaponsCannons\\FastFire09.wav"
+   ]
+  },
+  "tank_gun": {
+   "files": [
+    "sfx/tank_gun_01.ogg",
+    "sfx/tank_gun_05.ogg",
+    "sfx/tank_gun_08.ogg"
+   ],
+   "loop": false,
+   "from": [
+    "Best Of Sound FX 2025\\WeaponsCannons\\Cannon01-01.wav",
+    "Best Of Sound FX 2025\\WeaponsCannons\\Cannon15.wav",
+    "Best Of Sound FX 2025\\WeaponsCannons\\Cannon30.wav"
+   ]
+  },
+  "howitzer": {
+   "files": [
+    "sfx/howitzer_01.ogg",
+    "sfx/howitzer_06.ogg"
+   ],
+   "loop": false,
+   "from": [
+    "Best Of Sound FX 2025\\WeaponsCannons\\HeavyArtilleryShot003.wav",
+    "Best Of Sound FX 2025\\WeaponsCannons\\HeavyArtilleryShot081.wav"
+   ]
+  },
+  "mortar": {
+   "files": [
+    "sfx/mortar_01.ogg",
+    "sfx/mortar_06.ogg"
+   ],
+   "loop": false,
+   "from": [
+    "Best Of Sound FX 2025\\WeaponsCannons\\LightArtillery003.wav",
+    "Best Of Sound FX 2025\\WeaponsCannons\\LightArtillery115.wav"
+   ]
+  },
+  "rocket_launch": {
+   "files": [
+    "sfx/rocket_launch_01.ogg",
+    "sfx/rocket_launch_03.ogg",
+    "sfx/rocket_launch_06.ogg"
+   ],
+   "loop": false,
+   "from": [
+    "Best Of Sound FX 2025\\WeaponsMissiles\\MissileLaunch01.wav",
+    "Best Of Sound FX 2025\\WeaponsMissiles\\MissileLaunch15.wav",
+    "Best Of Sound FX 2025\\WeaponsMissiles\\MissileLaunch48.wav"
+   ]
+  },
+  "gun_far": {
+   "files": [
+    "sfx/gun_far_01.ogg",
+    "sfx/gun_far_05.ogg"
+   ],
+   "loop": false,
+   "from": [
+    "Best Of Sound FX 2025\\WeaponsCannons\\CannonFarAway01-01-01.wav",
+    "Best Of Sound FX 2025\\WeaponsCannons\\CannonFarAway04.wav"
+   ]
+  },
+  "rocket_far": {
+   "files": [
+    "sfx/rocket_far_01.ogg"
+   ],
+   "loop": false,
+   "from": [
+    "Best Of Sound FX 2025\\WeaponsMissiles\\LaunchFarAway03.wav"
+   ]
+  },
+  "whizz": {
+   "files": [
+    "sfx/whizz_01.ogg",
+    "sfx/whizz_06.ogg"
+   ],
+   "loop": false,
+   "from": [
+    "Best Of Sound FX 2025\\Impacts\\BulletsFlybyAndImpact01.wav",
+    "Best Of Sound FX 2025\\Impacts\\BulletsFlybyAndImpact41.wav"
+   ]
+  },
+  "expl_small": {
+   "files": [
+    "sfx/expl_small_01.ogg",
+    "sfx/expl_small_06.ogg"
+   ],
+   "loop": false,
+   "from": [
+    "Best Of Sound FX 2025\\WeaponsExplosions\\smallExplosion24.wav",
+    "Best Of Sound FX 2025\\WeaponsExplosions\\smallExplosion59.wav"
+   ]
+  },
+  "expl_mid": {
+   "files": [
+    "sfx/expl_mid_01.ogg",
+    "sfx/expl_mid_08.ogg"
+   ],
+   "loop": false,
+   "from": [
+    "Best Of Sound FX 2025\\WeaponsExplosions\\Explosion02.wav",
+    "Best Of Sound FX 2025\\WeaponsExplosions\\Explosion41.wav"
+   ]
+  },
+  "expl_big": {
+   "files": [
+    "sfx/expl_big_01.ogg",
+    "sfx/expl_big_06.ogg"
+   ],
+   "loop": false,
+   "from": [
+    "Best Of Sound FX 2025\\WeaponsExplosions\\BigExplosion02.wav",
+    "Best Of Sound FX 2025\\WeaponsExplosions\\BigExplosion22.wav"
+   ]
+  },
+  "expl_far": {
+   "files": [
+    "sfx/expl_far_01.ogg",
+    "sfx/expl_far_06.ogg"
+   ],
+   "loop": false,
+   "from": [
+    "Best Of Sound FX 2025\\WeaponsExplosions\\FarAway05-01.wav",
+    "Best Of Sound FX 2025\\WeaponsExplosions\\FarAway27.wav"
+   ]
+  },
+  "expl_metal": {
+   "files": [
+    "sfx/expl_metal_01.ogg",
+    "sfx/expl_metal_05.ogg"
+   ],
+   "loop": false,
+   "from": [
+    "Best Of Sound FX 2025\\WeaponsExplosions\\MetallicExplosion01.wav",
+    "Best Of Sound FX 2025\\WeaponsExplosions\\MetallicExplosion18.wav"
+   ]
+  },
+  "expl_tank": {
+   "files": [
+    "sfx/expl_tank_01.ogg",
+    "sfx/expl_tank_04.ogg"
+   ],
+   "loop": false,
+   "from": [
+    "Best Of Sound FX 2025\\WeaponsExplosions\\TankExplosion02.wav",
+    "Best Of Sound FX 2025\\WeaponsExplosions\\TankExplosion10.wav"
+   ]
+  },
+  "boom": {
+   "files": [
+    "sfx/boom_01.ogg",
+    "sfx/boom_04.ogg"
+   ],
+   "loop": false,
+   "from": [
+    "Best Of Sound FX 2025\\Booms\\CinematicImpacts01.wav",
+    "Best Of Sound FX 2025\\Booms\\CinematicImpacts51.wav"
+   ]
+  },
+  "collapse": {
+   "files": [
+    "sfx/collapse_01.ogg",
+    "sfx/collapse_04.ogg"
+   ],
+   "loop": false,
+   "from": [
+    "Best Of Sound FX 2025\\Impacts\\Collapse02.wav",
+    "Best Of Sound FX 2025\\Impacts\\Collapse09.wav"
+   ]
+  },
+  "death_voice": {
+   "files": [
+    "sfx/death_voice_01.ogg",
+    "sfx/death_voice_04.ogg",
+    "sfx/death_voice_08.ogg",
+    "sfx/death_voice_11.ogg",
+    "sfx/death_voice_15.ogg",
+    "sfx/death_voice_18.ogg"
+   ],
+   "loop": false,
+   "from": [
+    "Best Of Sound FX 2025\\HumanSFX\\PainScream01.wav",
+    "Best Of Sound FX 2025\\HumanSFX\\PainScream19.wav",
+    "Best Of Sound FX 2025\\HumanSFX\\Screams25.wav",
+    "Best Of Sound FX 2025\\HumanSFX\\Screams48.wav",
+    "Action RPG Characters\\Vocal Files\\Jamaal\\Wimp\\AA_GenericAttackSounds\\Male_Death_03_Jamaal2.wav",
+    "Action RPG Characters\\Vocal Files\\Patrick\\Methodical\\GenericBattleSounds\\Male_Death_01_Patrick.wav"
+   ]
+  },
+  "tank_loop": {
+   "files": [
+    "sfx/tank_loop_01.ogg"
+   ],
+   "loop": true,
+   "from": [
+    "Best Of Sound FX 2025\\TransportTank\\Tank02_loop.wav"
+   ]
+  },
+  "heli_loop": {
+   "files": [
+    "sfx/heli_loop_01.ogg"
+   ],
+   "loop": true,
+   "from": [
+    "Best Of Sound FX 2025\\TransportHelicopter\\Helicopter03_loop.wav"
+   ]
+  },
+  "march_loop": {
+   "files": [
+    "sfx/march_loop_01.ogg"
+   ],
+   "loop": true,
+   "from": [
+    "Best Of Sound FX 2025\\Footsteps\\MarchingSoldiers01_loop.wav"
+   ]
+  },
+  "battle_loop": {
+   "files": [
+    "sfx/battle_loop_01.ogg"
+   ],
+   "loop": true,
+   "from": [
+    "Best Of Sound FX 2025\\HumanSFX\\Battle01_loop.wav"
+   ]
+  },
+  "fire_loop": {
+   "files": [
+    "sfx/fire_loop_01.ogg"
+   ],
+   "loop": true,
+   "from": [
+    "Best Of Sound FX 2025\\Foley\\MassiveFire03_loop.wav"
+   ]
+  },
+  "wind_loop": {
+   "files": [
+    "sfx/wind_loop_01.ogg"
+   ],
+   "loop": true,
+   "from": [
+    "generated/wind_loop.wav (Stable Audio 3, D:\\AudioAI)"
+   ]
+  },
+  "war_far_loop": {
+   "files": [
+    "sfx/war_far_loop_01.ogg"
+   ],
+   "loop": true,
+   "from": [
+    "generated/war_far_loop.wav (Stable Audio 3, D:\\AudioAI)"
+   ]
+  },
+  "hammer": {
+   "files": [
+    "sfx/hammer_01.ogg",
+    "sfx/hammer_05.ogg",
+    "sfx/hammer_10.ogg"
+   ],
+   "loop": false,
+   "from": [
+    "Best Of Sound FX 2025\\MachineSFX\\Hammer001.wav",
+    "Best Of Sound FX 2025\\MachineSFX\\HammerOnMetal004.wav",
+    "Best Of Sound FX 2025\\MachineSFX\\HammerOnWood005.wav"
+   ]
+  },
+  "drill": {
+   "files": [
+    "sfx/drill_01.ogg"
+   ],
+   "loop": false,
+   "from": [
+    "Best Of Sound FX 2025\\MachineSFX\\PowerDrive001.wav"
+   ]
+  },
+  "birds": {
+   "files": [
+    "sfx/birds_01.ogg",
+    "sfx/birds_08.ogg"
+   ],
+   "loop": false,
+   "from": [
+    "Best Of Sound FX 2025\\AnimalBirds\\SongBird01.wav",
+    "Best Of Sound FX 2025\\AnimalBirds\\SongThrush42.wav"
+   ]
+  },
+  "click": {
+   "files": [
+    "sfx/click_01.ogg",
+    "sfx/click_04.ogg"
+   ],
+   "loop": false,
+   "from": [
+    "Best Of Sound FX 2025\\InterfaceSounds\\Click01-03.wav",
+    "Best Of Sound FX 2025\\InterfaceSounds\\click22-01.wav"
+   ]
+  },
+  "confirm": {
+   "files": [
+    "sfx/confirm_01.ogg",
+    "sfx/confirm_04.ogg"
+   ],
+   "loop": false,
+   "from": [
+    "Best Of Sound FX 2025\\InterfaceSounds\\Confirm01.wav",
+    "Best Of Sound FX 2025\\InterfaceSounds\\Confirm59.wav"
+   ]
+  },
+  "deny": {
+   "files": [
+    "sfx/deny_01.ogg",
+    "sfx/deny_03.ogg"
+   ],
+   "loop": false,
+   "from": [
+    "Best Of Sound FX 2025\\InterfaceSounds\\Deny01.wav",
+    "Best Of Sound FX 2025\\InterfaceSounds\\Deny41.wav"
+   ]
+  },
+  "menu_open": {
+   "files": [
+    "sfx/menu_open_01.ogg"
+   ],
+   "loop": false,
+   "from": [
+    "Game Makers Sound Effects Kit Part 1\\War UI\\Menu_Navigation\\War_UI_MenuMenu_Bulkhead_Transition_1.wav"
+   ]
+  },
+  "menu_close": {
+   "files": [
+    "sfx/menu_close_01.ogg"
+   ],
+   "loop": false,
+   "from": [
+    "Best Of Sound FX 2025\\InterfaceSounds\\CloseMenue01.wav"
+   ]
+  },
+  "place": {
+   "files": [
+    "sfx/place_01.ogg",
+    "sfx/place_04.ogg"
+   ],
+   "loop": false,
+   "from": [
+    "Best Of Sound FX 2025\\Impacts\\Stone01.wav",
+    "Best Of Sound FX 2025\\Impacts\\Stone14.wav"
+   ]
+  },
+  "built": {
+   "files": [
+    "sfx/built_01.ogg"
+   ],
+   "loop": false,
+   "from": [
+    "Game Makers Sound Effects Kit Part 1\\War UI\\Unlocks\\War_UI_Unlocks_Achievement_Simple_Dogtag_1.wav"
+   ]
+  },
+  "researched": {
+   "files": [
+    "sfx/researched_01.ogg"
+   ],
+   "loop": false,
+   "from": [
+    "Game Makers Sound Effects Kit Part 1\\Ambient Game\\Score\\Ambient_Game_Arcade_Positive_Victory_Stab_Melodic_Hit_1.wav"
+   ]
+  },
+  "era_up": {
+   "files": [
+    "sfx/era_up_01.ogg"
+   ],
+   "loop": false,
+   "from": [
+    "Game Makers Sound Effects Kit Part 1\\War UI\\Drum_Movements\\War_UI_Drum_Movement_War_Ensemble_1.wav"
+   ]
+  },
+  "alert": {
+   "files": [
+    "sfx/alert_01.ogg"
+   ],
+   "loop": false,
+   "from": [
+    "Game Makers Sound Effects Kit Part 1\\War UI\\Notifications\\War_UI_Noftification_Alert_Dark_Slam_1.wav"
+   ]
+  },
+  "siren": {
+   "files": [
+    "sfx/siren_01.ogg"
+   ],
+   "loop": false,
+   "from": [
+    "Best Of Sound FX 2025\\Foley\\AirRaidSirens01.wav"
+   ]
+  },
+  "radio": {
+   "files": [
+    "sfx/radio_01.ogg"
+   ],
+   "loop": false,
+   "from": [
+    "Best Of Sound FX 2025\\Foley\\RadioNoises01_loop.wav"
+   ]
+  },
+  "lost": {
+   "files": [
+    "sfx/lost_01.ogg"
+   ],
+   "loop": false,
+   "from": [
+    "Game Makers Sound Effects Kit Part 1\\Ambient Game\\Score\\Ambient_Game_Negative_Dark_Static_Death_1.wav"
+   ]
+  },
+  "razed": {
+   "files": [
+    "sfx/razed_01.ogg"
+   ],
+   "loop": false,
+   "from": [
+    "Game Makers Sound Effects Kit Part 1\\War UI\\Notifications\\War_UI_Noftification_Killstreak_Big_Shot_1.wav"
+   ]
+  },
+  "town": {
+   "files": [
+    "sfx/town_01.ogg"
+   ],
+   "loop": false,
+   "from": [
+    "Game Makers Sound Effects Kit Part 1\\War UI\\Notifications\\War_UI_Noftification_Enemy_Flag_Grab_1.wav"
+   ]
+  },
+  "fallen": {
+   "files": [
+    "sfx/fallen_01.ogg"
+   ],
+   "loop": false,
+   "from": [
+    "Game Makers Sound Effects Kit Part 1\\War UI\\Drum_Movements\\War_UI_Drum_Movement_Outnumbered_Hit_1.wav"
+   ]
+  }
+ },
+ "voice": {
+  "ann_welcome": {
+   "files": [
+    "voice/ann_welcome.ogg"
+   ],
+   "text": "Command post online. Build up your economy, commander, and take the field."
+  },
+  "ann_built": {
+   "files": [
+    "voice/ann_built.ogg"
+   ],
+   "text": "Construction complete."
+  },
+  "ann_upgraded": {
+   "files": [
+    "voice/ann_upgraded.ogg"
+   ],
+   "text": "Upgrade complete."
+  },
+  "ann_researched": {
+   "files": [
+    "voice/ann_researched.ogg"
+   ],
+   "text": "Research complete."
+  },
+  "ann_new_units": {
+   "files": [
+    "voice/ann_new_units.ogg"
+   ],
+   "text": "New units available."
+  },
+  "ann_era_2": {
+   "files": [
+    "voice/ann_era_2.ogg"
+   ],
+   "text": "We have entered the second era. Mechanised forces are ready."
+  },
+  "ann_era_3": {
+   "files": [
+    "voice/ann_era_3.ogg"
+   ],
+   "text": "Third era reached. Combined arms are online."
+  },
+  "ann_era_4": {
+   "files": [
+    "voice/ann_era_4.ogg"
+   ],
+   "text": "Fourth era. Modern warfare is ours to command."
+  },
+  "ann_attack": {
+   "files": [
+    "voice/ann_attack.ogg"
+   ],
+   "text": "Our base is under attack."
+  },
+  "ann_hq_attack": {
+   "files": [
+    "voice/ann_hq_attack.ogg"
+   ],
+   "text": "Commander, our headquarters is under attack!"
+  },
+  "ann_lost": {
+   "files": [
+    "voice/ann_lost.ogg"
+   ],
+   "text": "Building lost."
+  },
+  "ann_enemy_razed": {
+   "files": [
+    "voice/ann_enemy_razed.ogg"
+   ],
+   "text": "Enemy structure destroyed."
+  },
+  "ann_funds": {
+   "files": [
+    "voice/ann_funds.ogg"
+   ],
+   "text": "Insufficient resources."
+  },
+  "ann_power": {
+   "files": [
+    "voice/ann_power.ogg"
+   ],
+   "text": "Low power."
+  },
+  "ann_command": {
+   "files": [
+    "voice/ann_command.ogg"
+   ],
+   "text": "Command limit reached. Build supply depots."
+  },
+  "ann_town": {
+   "files": [
+    "voice/ann_town.ogg"
+   ],
+   "text": "Town captured."
+  },
+  "ann_town_lost": {
+   "files": [
+    "voice/ann_town_lost.ogg"
+   ],
+   "text": "We have lost a town."
+  },
+  "ann_fire": {
+   "files": [
+    "voice/ann_fire.ogg"
+   ],
+   "text": "Fire mission confirmed. Rounds on the way."
+  },
+  "ann_fire_ready": {
+   "files": [
+    "voice/ann_fire_ready.ogg"
+   ],
+   "text": "Artillery standing by."
+  },
+  "ann_arrow_1": {
+   "files": [
+    "voice/ann_arrow_1.ogg"
+   ],
+   "text": "Moving out."
+  },
+  "ann_arrow_2": {
+   "files": [
+    "voice/ann_arrow_2.ogg"
+   ],
+   "text": "Attacking along your line of advance."
+  },
+  "ann_arrow_3": {
+   "files": [
+    "voice/ann_arrow_3.ogg"
+   ],
+   "text": "Understood. All units, advance."
+  },
+  "ann_line_1": {
+   "files": [
+    "voice/ann_line_1.ogg"
+   ],
+   "text": "Holding the line."
+  },
+  "ann_line_2": {
+   "files": [
+    "voice/ann_line_2.ogg"
+   ],
+   "text": "Digging in."
+  },
+  "ann_target": {
+   "files": [
+    "voice/ann_target.ogg"
+   ],
+   "text": "Target marked."
+  },
+  "ann_fallen": {
+   "files": [
+    "voice/ann_fallen.ogg"
+   ],
+   "text": "A rival faction has been eliminated."
+  },
+  "ann_victory": {
+   "files": [
+    "voice/ann_victory.ogg"
+   ],
+   "text": "Victory. The field is ours, commander."
+  },
+  "ann_defeat": {
+   "files": [
+    "voice/ann_defeat.ogg"
+   ],
+   "text": "Our headquarters has fallen. We are defeated."
+  },
+  "ann_shelled": {
+   "files": [
+    "voice/ann_shelled.ogg"
+   ],
+   "text": "Incoming artillery. We are under bombardment."
+  },
+  "ann_enemy_mission": {
+   "files": [
+    "voice/ann_enemy_mission.ogg"
+   ],
+   "text": "Enemy fire mission inbound. Take cover!"
+  }
+ },
+ "music": {
+  "calm": [
+   {
+    "title": "Hope",
+    "file": "music/hope.ogg",
+    "from": "Mega Music Pack/Cinematic Inspirational Music/Hope.mp3",
+    "gain_db": 2.08
+   },
+   {
+    "title": "Last Moments of Peace",
+    "file": "music/last_moments_of_peace.ogg",
+    "from": "Mega Music Pack/Adventure Orchestral Themes/Last Moments of Peace.mp3",
+    "gain_db": 0.98
+   }
+  ],
+  "battle": [
+   {
+    "title": "Reinforcement",
+    "file": "music/reinforcement.ogg",
+    "from": "Mega Music Pack/Action Soundtrack Pack/MP3/Reinforcement.mp3",
+    "gain_db": -4.02
+   },
+   {
+    "title": "Prepare for Battle",
+    "file": "music/prepare_for_battle.ogg",
+    "from": "Mega Music Pack/Action Soundtrack Pack/MP3/Prepare for Battle.mp3",
+    "gain_db": -1.02
+   }
+  ],
+  "victory": [
+   {
+    "title": "Triumph",
+    "file": "music/triumph.ogg",
+    "from": "Mega Music Pack/Battle Music Pack/Triumph.mp3",
+    "gain_db": 0.18
+   }
+  ],
+  "defeat": [
+   {
+    "title": "Evil is Near",
+    "file": "music/evil_is_near.ogg",
+    "from": "Mega Music Pack/Adventure Orchestral Themes/Evil is Near.mp3",
+    "gain_db": 1.78
+   }
+  ]
+ }
+}
